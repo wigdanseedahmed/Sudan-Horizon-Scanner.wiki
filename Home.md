@@ -9,7 +9,7 @@
 * Anjom Yagoup: Statistician
 * Nihal Ibrahim: Software Developer
 
-## **Software Design**
+## **System Design**
 The system consists of two components: an AI component and an application/website component responsible for showcasing the AI.
 
 ### **The AI Component**
