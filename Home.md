@@ -10,27 +10,38 @@
 * Nihal Ibrahim: Software Developer
 
 ## **Software Design**
+The system consists of two components: an AI component and an application/website component responsible for showcasing the AI.
 
-### **Data collection**
+### **The AI Component**
 
-The first stage is to collect data to be used in the designing, developing, and training phase of the model that will be then used for sentiment analysis, text classification (according to the issues), summary, and gap assessment. Data will be collected from different sources including but not limited to kaggle, GitHub, social media, news articles, and official documents.
+#### **Data collection**
 
-### **Data cleaning and labeling**
+In the initial phase, data will be gathered from various sources, such as Kaggle, GitHub, social media, news articles, and official documents. This data will serve as the foundation for designing, developing, and training the model for tasks like sentiment analysis, text classification based on specific issues, summarization, and gap assessment.
 
-The second stage the data will be cleaned to determine which data is relevant and which is not. Then labeled for both the sentiment analysis and the text classification. The sentiment analysis will have three labels; negative, neutral, and positive. The text classification will be a predefined list of the issues that is approved by the team. The number of data outputted should not be less than 10,000. Their are two methods of manually labeling data, by using focus groups made of 3 people and using the best 2 out of 3 method, or by using an expert content analysis.
+#### **Data cleaning and labelling**
 
-### **Data Augmentation**
+In the second phase, the collected data will undergo a cleaning process to identify relevant information and eliminate irrelevant data. It will then be labeled for both sentiment analysis and text classification. Sentiment analysis will involve categorizing the data into three labels: negative, neutral, and positive. For text classification, a predefined list of approved issues will be used. The goal is to have a minimum of 10,000 labeled data outputs. There are two methods for manual labeling: using focus groups consisting of three individuals and applying the "best 2 out of 3" method, or employing expert content analysis.
 
-The third stage will be increasing the data. This stage will have to phases, the first one will be writing a model using IDF to do the sentiment analysis and text classification for more than 1,000 texts. The second phase will be to manual confirm that the labeling has been done corrected. Once confirmed, the the data augmented in the end should be over 500,000 texts. 
+#### **Data Augmentation**
 
-### **Emerging Issue Model: Training and Validation**
+The fourth stage will consist of two phases as well. 
 
-The fourth stage will also be divided into two. The first phase will focus on training the BERT model into learning a new language, this will be done by training and validating the data already augmented, by the end of this phase we will have created a BERT model tailored for the language of the country we are targeting. The next phase will be to use the model for sentiment analysis, text classification, and summary.
+In the first phase, the focus will be on training the BERT (Bidirectional Encoder Representations from Transformers) model to learn a new language. This will involve training and validating the augmented data, with the goal of creating a BERT model specifically tailored for the language of the target country. 
 
-### **Gap Assessment Model: Training and Validation**
+Once the language-specific BERT model is created, the second phase will involve utilizing the model for tasks such as sentiment analysis, text classification, and summarization. The trained model will be applied to analyze and categorize texts based on sentiment, classify them according to predefined categories, and generate concise summaries.
 
-The fifth stage will be to create a gap assessment model that will shed light on the emerging issue, and what has been done and/or is currently being done in terms of projects to aid in solving the issue.
+#### **Emerging Issue Model: Training and Validation**
 
-### **Testing and Evaluation**
+The fourth stage will consist of two phases as well. 
 
-The final stage will be to test and evaluate the output of the BERT model and to determine whether any modification and adjustments will be made.
+In the first phase, the focus will be on training the BERT (Bidirectional Encoder Representations from Transformers) model to learn a new language. This will involve training and validating the augmented data, with the goal of creating a BERT model specifically tailored for the language of the target country. 
+
+Once the language-specific BERT model is created, the second phase will involve utilizing the model for tasks such as sentiment analysis, text classification, and summarization. The trained model will be applied to analyze and categorize texts based on sentiment, classify them according to predefined categories, and generate concise summaries.
+
+#### **Gap Assessment Model: Training and Validation**
+
+In the fifth stage, the focus will be on creating a gap assessment model. This model will analyze the data and provide insights into emerging issues, as well as identify and evaluate the existing projects that aim to address these issues. The gap assessment model will help identify areas where there is a need for further intervention or improvement, highlighting the gaps between current efforts and the desired outcomes. This analysis will provide valuable information for decision-making and prioritizing future projects to effectively tackle the identified issues.
+
+#### **Testing and Evaluation**
+
+In the final stage, the focus will be on testing and evaluating the output of the BERT model. The model's performance will be assessed to determine its effectiveness in sentiment analysis, text classification, and summary tasks. This evaluation will involve comparing the model's predictions with known ground truth labels and assessing metrics such as accuracy, precision, recall, and F1 score. Based on the evaluation results, modifications and adjustments may be made to further improve the model's performance and address any identified limitations or issues. This iterative process of testing, evaluating, and refining the model will help ensure its reliability and effectiveness in real-world applications.
